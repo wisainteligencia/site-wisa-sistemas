@@ -1,0 +1,168 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap');
+
+/* WiSa Consultoria e Sistemas - Design System
+   Paleta: Bordô/Vinho + Dourado + Neutros
+   Identidade: Profissional, Confiável, Tecnológica
+*/
+
+@layer base {
+  :root {
+    /* Core brand colors - Wine/Burgundy theme */
+    --background: 345 30% 10%;
+    --foreground: 40 20% 95%;
+
+    --card: 345 35% 14%;
+    --card-foreground: 40 20% 95%;
+
+    --popover: 345 35% 14%;
+    --popover-foreground: 40 20% 95%;
+
+    /* Primary: Deep Burgundy */
+    --primary: 345 45% 25%;
+    --primary-foreground: 40 50% 95%;
+
+    /* Secondary: Warm Gold */
+    --secondary: 42 80% 55%;
+    --secondary-foreground: 345 45% 15%;
+
+    /* Muted: Soft burgundy */
+    --muted: 345 25% 20%;
+    --muted-foreground: 40 15% 70%;
+
+    /* Accent: Bright Gold */
+    --accent: 42 90% 58%;
+    --accent-foreground: 345 45% 12%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 345 25% 25%;
+    --input: 345 25% 22%;
+    --ring: 42 80% 55%;
+
+    --radius: 0.75rem;
+
+    /* Custom WiSa tokens */
+    --wine: 345 45% 25%;
+    --wine-dark: 345 50% 15%;
+    --wine-light: 345 35% 35%;
+    --gold: 42 80% 55%;
+    --gold-light: 42 90% 70%;
+    --gold-dark: 38 75% 45%;
+    --cream: 40 30% 92%;
+    --cream-dark: 40 20% 85%;
+
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(345 50% 18%) 0%, hsl(345 45% 25%) 50%, hsl(340 40% 20%) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(345 35% 16%) 0%, hsl(345 40% 12%) 100%);
+    --gradient-gold: linear-gradient(135deg, hsl(42 80% 55%) 0%, hsl(38 85% 50%) 100%);
+    --gradient-cta: linear-gradient(135deg, hsl(42 85% 52%) 0%, hsl(38 90% 48%) 100%);
+
+    /* Shadows */
+    --shadow-soft: 0 4px 20px -4px hsl(345 50% 8% / 0.4);
+    --shadow-card: 0 8px 32px -8px hsl(345 50% 8% / 0.5);
+    --shadow-gold: 0 4px 24px -4px hsl(42 80% 50% / 0.3);
+    --shadow-elevated: 0 12px 40px -12px hsl(345 50% 8% / 0.6);
+
+    --sidebar-background: 345 30% 10%;
+    --sidebar-foreground: 40 20% 95%;
+    --sidebar-primary: 42 80% 55%;
+    --sidebar-primary-foreground: 345 45% 12%;
+    --sidebar-accent: 345 35% 20%;
+    --sidebar-accent-foreground: 40 20% 95%;
+    --sidebar-border: 345 25% 25%;
+    --sidebar-ring: 42 80% 55%;
+  }
+
+  .dark {
+    --background: 345 30% 10%;
+    --foreground: 40 20% 95%;
+    --card: 345 35% 14%;
+    --card-foreground: 40 20% 95%;
+    --popover: 345 35% 14%;
+    --popover-foreground: 40 20% 95%;
+    --primary: 345 45% 25%;
+    --primary-foreground: 40 50% 95%;
+    --secondary: 42 80% 55%;
+    --secondary-foreground: 345 45% 15%;
+    --muted: 345 25% 20%;
+    --muted-foreground: 40 15% 70%;
+    --accent: 42 90% 58%;
+    --accent-foreground: 345 45% 12%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 345 25% 25%;
+    --input: 345 25% 22%;
+    --ring: 42 80% 55%;
+    --sidebar-background: 345 30% 10%;
+    --sidebar-foreground: 40 20% 95%;
+    --sidebar-primary: 42 80% 55%;
+    --sidebar-primary-foreground: 345 45% 12%;
+    --sidebar-accent: 345 35% 20%;
+    --sidebar-accent-foreground: 40 20% 95%;
+    --sidebar-border: 345 25% 25%;
+    --sidebar-ring: 42 80% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Inter', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poppins', sans-serif;
+  }
+}
+
+@layer utilities {
+  .text-gradient-gold {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, hsl(42 80% 55%) 0%, hsl(38 85% 50%) 100%);
+  }
+
+  .bg-gradient-hero {
+    background: var(--gradient-hero);
+  }
+
+  .bg-gradient-card {
+    background: var(--gradient-card);
+  }
+
+  .bg-gradient-gold {
+    background: var(--gradient-gold);
+  }
+
+  .bg-gradient-cta {
+    background: var(--gradient-cta);
+  }
+
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+
+  .shadow-gold {
+    box-shadow: var(--shadow-gold);
+  }
+
+  .shadow-elevated {
+    box-shadow: var(--shadow-elevated);
+  }
+
+  .glass-card {
+    @apply backdrop-blur-md bg-card/80 border border-border/50;
+  }
+}
